@@ -1,0 +1,128 @@
+{
+  "project": "BODOR 邦德激光 27.13s Brand Promo (V3 All-AI Commercial Cinema)",
+  "route": "Route 2 (Tangent 4-Circle C1 Eulerian S-Wave -> 0.60*H Outer Ring -> 0.42*H 3D Brushed Titanium Finale)",
+  "fps": 30,
+  "total_frames": 814,
+  "duration_sec": 27.133,
+  "master_spec": {
+    "resolution": "3840x2160",
+    "video_codec": "libx264 (High, yuv420p, crf=16, preset=medium, +faststart)",
+    "video_bitrate_mbps": 38.76,
+    "audio_codec": "aac (LC, 44100Hz, stereo, 192k)",
+    "file_size_mb": 125.88
+  },
+  "geometry": {
+    "svg_viewbox": [1000, 1000],
+    "outer_circle": { "cx": 500.0, "cy": 500.0, "r_mid": 466.64, "sw": 26.73, "diam_svg": 960.01 },
+    "bowls_svg": [
+      [244.88, 529.07, 70.64, 28.11],
+      [400.66, 529.07, 70.64, 28.11],
+      [556.08, 529.07, 70.64, 28.11],
+      [712.23, 529.07, 70.64, 28.11]
+    ],
+    "macro_outer_diam_ratio_h": 0.34,
+    "macro_outer_diam_ratio_equiv": 1.92693,
+    "macro_end_f": 462,
+    "zoom_end_f": 504,
+    "outer_done_f": 670,
+    "finale_start_f": 670,
+    "finale_morph_frames": 32,
+    "finale_glint_exp": 1.45,
+    "finale_diameter_ratio": 0.42
+  },
+  "verified_kinematics_4k": {
+    "macro_omega_deg_per_f": 3.11688,
+    "macro_ds_px_per_f": 16.659,
+    "macro_cv_pct": 0.0008,
+    "outer_omega_deg_per_f": 2.16867,
+    "outer_ds_px_per_f": 23.843,
+    "outer_cv_pct": 0.0,
+    "f462_max_bowl_jump_px": 0.0,
+    "f570_delta_omega_deg": 0.0,
+    "f670_angle_deg": 0.0,
+    "f670_omega_pre_to_post": [2.1687, 2.1653]
+  },
+  "macro_arcs_1440_deg": [
+    { "key": "b0_up",      "bowl_idx": 0, "start_deg": 180.0, "span_deg": 180.0, "cw": true },
+    { "key": "b1_lo",      "bowl_idx": 1, "start_deg": 180.0, "span_deg": 180.0, "cw": false },
+    { "key": "b2_up",      "bowl_idx": 2, "start_deg": 180.0, "span_deg": 180.0, "cw": true },
+    { "key": "b3_maj_ccw", "bowl_idx": 3, "start_deg": 180.0, "span_deg": 270.0, "cw": false },
+    { "key": "b3_tl_ccw",  "bowl_idx": 3, "start_deg": 270.0, "span_deg": 90.0,  "cw": false },
+    { "key": "b2_lo",      "bowl_idx": 2, "start_deg": 0.0,   "span_deg": 180.0, "cw": true },
+    { "key": "b1_up",      "bowl_idx": 1, "start_deg": 0.0,   "span_deg": 180.0, "cw": false },
+    { "key": "b0_lo",      "bowl_idx": 0, "start_deg": 0.0,   "span_deg": 180.0, "cw": true }
+  ],
+  "lock_config": {
+    "01": { "cx": 0.274,  "cy": 0.501,  "r": 0.081,  "flip_x": false },
+    "02": { "cx": 0.4202, "cy": 0.5,    "r": 0.126,  "flip_x": false },
+    "03": { "cx": 0.5914, "cy": 0.5023, "r": 0.1162, "flip_x": false },
+    "04": { "cx": 0.7393, "cy": 0.495,  "r": 0.122,  "flip_x": false },
+    "05": { "cx": 0.5798, "cy": 0.5,    "r": 0.126,  "flip_x": false },
+    "06": { "cx": 0.4211, "cy": 0.4654, "r": 0.1077, "flip_x": false },
+    "07": { "cx": 0.2607, "cy": 0.5,    "r": 0.126,  "flip_x": false },
+    "08": { "cx": 0.5,    "cy": 0.455,  "r": 0.2381, "flip_x": false },
+    "09": { "cx": 0.4996, "cy": 0.5007, "r": 0.335,  "flip_x": false }
+  },
+  "flow_clip_profiles": {
+    "1": {
+      "subject": "Full-sky clouds Annular Eclipse", "title_cn": "源起", "title_en": "ORIGIN",
+      "window": [0, 66], "t_start": 5.4, "dcx_1080": 500.6, "dcy_1080": 540.0,
+      "dx0": 8.64, "vx": 2.22, "dy0": -0.46, "vy": -0.19, "s_fix": 1.014, "zoom_rate": 0.0,
+      "note": "Tail window skips heavy cloud occlusion; retains subtle opening cloud wisp."
+    },
+    "2": {
+      "subject": "BBC Underwater Pulsing Jellyfish", "title_cn": "灵动", "title_en": "LIFE",
+      "window": [50, 124], "t_start": 0.35, "dcx_1080": 806.9, "dcy_1080": 540.0,
+      "dx0": 0.0, "vx": 0.0, "dy0": 0.0, "vy": 0.0, "s_fix": 1.0, "zoom_rate": 0.0,
+      "note": "Option 2 pure trim (zero scaling); bell expands onto white arc around f=82..96."
+    },
+    "3": {
+      "subject": "Full Moon with midnight clouds", "title_cn": "指引", "title_en": "GUIDANCE",
+      "window": [108, 181], "t_start": 0.0, "dcx_1080": 1113.1, "dcy_1080": 540.0,
+      "dx0": -1.1, "vx": 2.08, "dy0": -0.6, "vy": -1.2, "s_fix": 1.0085, "zoom_rate": 0.0
+    },
+    "4": {
+      "subject": "Swiss Titanium Tourbillon yellow-gold balance wheel", "title_cn": "精密", "title_en": "PRECISION",
+      "window": [165, 268], "t_start": 4.5, "dcx_1080": 1419.4, "dcy_1080": 540.0,
+      "dx0": 0.0, "vx": 0.0, "dy0": 0.0, "vy": 0.0, "s_fix": 1.0, "zoom_rate": 0.0,
+      "note": "Ultra-smooth rotating window 4.50..7.93s (step_std=0.058px, d2/d1=1.61)."
+    },
+    "5": {
+      "subject": "Blue-hour Drone Roundabout", "title_cn": "秩序", "title_en": "ORDER",
+      "window": [252, 355], "t_start": 0.0, "dcx_1080": 1113.1, "dcy_1080": 540.0,
+      "dx0": -28.0, "vx": 1.33, "dy0": -28.0, "vy": 0.0, "s_fix": 1.115, "zoom_rate": 0.0104,
+      "note": "Exact center (+1, +0)px @ 720p, full-bleed across entire clip."
+    },
+    "6": {
+      "subject": "Black Panther Amber Eye", "title_cn": "洞察", "title_en": "INSIGHT",
+      "window": [339, 412], "t_start": 2.0, "dcx_1080": 806.9, "dcy_1080": 540.0,
+      "dx0": 0.0, "vx": 0.0, "dy0": 0.0, "vy": 0.0, "s_fix": 1.0, "zoom_rate": 0.0,
+      "note": "Starts at t=2.00s to skip the blink around t=1.25s."
+    },
+    "7": {
+      "subject": "Belize Great Blue Hole (yachts + surf + cloud shadows)", "title_cn": "聚能", "title_en": "FOCUS",
+      "window": [396, 502], "t_start": 0.0, "dcx_1080": 500.6, "dcy_1080": 540.0,
+      "dx0": 0.0, "vx": 0.18, "dy0": 0.0, "vy": 0.68, "s_fix": 1.004, "zoom_rate": 0.0
+    },
+    "8": {
+      "subject": "Hollow Golden-White Circular Ring Firework", "title_cn": "致远", "title_en": "HORIZON",
+      "window": [504, 616], "t_start": 0.0, "dcx_1080": 960.0, "dcy_1080": 540.0,
+      "dx0": 0.0, "vx": 0.0, "dy0": 0.0, "vy": 0.0, "s_fix": 1.0, "zoom_rate": 0.0,
+      "note": "Full 360-deg fade-in (NO half-circle dark wedge mask)."
+    },
+    "9": {
+      "subject": "Deep-Space Earth", "title_cn": "无界", "title_en": "BOUNDLESS",
+      "window": [573, 696], "t_start": 0.0, "dcx_1080": 960.0, "dcy_1080": 540.0,
+      "dx0": 0.0, "vx": 0.0, "dy0": 0.0, "vy": 0.0, "s_fix": 1.0, "zoom_rate": 0.01676,
+      "space_black": true
+    }
+  },
+  "finale": {
+    "palette": "titanium_silver",
+    "tagline_cn": "以 · 光 · 塑 · 界",
+    "tagline_en": "DARE TO DREAM",
+    "tagline_fade_frames": [696, 726],
+    "flare_window_radius_mult": 24.0,
+    "flare_smoothstep": [0.58, 0.98]
+  }
+}
